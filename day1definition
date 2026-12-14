@@ -1,0 +1,33 @@
+Here is a summary of the session:
+
+The session was an introductory class on Microsoft Azure, part of the Azure DevOps Batch-45. The instructor, Vikas, began by discussing why learning Azure is important alongside AWS and GCP, emphasizing multi-cloud demand in the industry. He explained that cloud platforms are largely similar, with differences mainly in service names and minor functionality.
+
+Vikas then did a high-level comparison of AWS, GCP, and Azure services:
+
+Virtual Machines: EC2 (AWS), VM Instance (GCP), Azure VM
+
+Object Storage: S3 (AWS), Cloud Storage (GCP), Blob Storage (Azure)
+
+Relational Database: RDS (AWS), Cloud SQL (GCP), Azure SQL Database
+
+Identity Management: IAM (AWS and GCP), Azure AD / Entra ID (Azure)
+
+Networking: VPC (AWS and GCP), VNet (Azure)
+
+Kubernetes: EKS (AWS), GKE (GCP), AKS (Azure)
+
+Serverless: Lambda (AWS), Cloud Functions (GCP), Azure Functions (Azure)
+
+Messaging/Queue: SQS (AWS), Pub/Sub (GCP), Azure Service Bus / Queue
+
+Monitoring: CloudWatch (AWS), Cloud Logging (GCP), Azure Monitor
+
+CDN: CloudFront (AWS), with approximately 700 POP/edge locations globally
+
+Vikas explained concepts like CDN and edge locations using real-world examples like Dmart and Netflix. He also discussed EFS as a network shared file system connectable to multiple instances, and the difference between HDD and SSD storage.
+
+Students participated by answering questions about these services and their real-world usage. Vikas encouraged everyone to create a free Azure account for hands-on practice and stressed the importance of building a strong profile, good background setup on camera, and being interview-ready.
+
+He also shared a real project example where Azure Functions were used to automatically resize images uploaded to blob storage, demonstrating serverless computing in practice.
+
+The session concluded with Vikas motivating students to add cloud projects to their resumes and to continuously upgrade their skills for better career opportunities.
