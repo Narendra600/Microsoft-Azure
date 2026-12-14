@@ -28,6 +28,28 @@ Vikas explained concepts like CDN and edge locations using real-world examples l
 
 Students participated by answering questions about these services and their real-world usage. Vikas encouraged everyone to create a free Azure account for hands-on practice and stressed the importance of building a strong profile, good background setup on camera, and being interview-ready.
 
+
+Here is a summary of the last 25 minutes of the session:
+
+Vikas discussed the Azure DevOps platform and its key components. He explained the difference between the Azure Portal (portal.azure.com) for cloud services and Azure DevOps (dev.azure.com) for CI/CD pipelines and project management.
+
+He covered the concept of Landing Zones and Azure account hierarchy, explaining that a Tenant represents the entire organization, Management Groups contain rules and policies, and Subscriptions handle billing. He warned students not to create multiple subscriptions accidentally, as each one has separate billing.
+
+Vikas then demonstrated how to create a free Azure account, mentioning that a credit or debit card, Microsoft account, and mobile number are required. He also explained how to cancel a subscription if needed.
+
+He walked through Azure DevOps services, which include:
+
+Boards (similar to Jira for ticket and backlog management)
+Pipelines (for CI/CD, similar to Jenkins)
+Repos (source code management, similar to GitHub)
+Test Plans (for unit testing)
+Artifacts (similar to Nexus or JFrog)
+Wiki (for documentation, similar to Confluence)
+Vikas created a sample project live to show how all five services become instantly available once a project is created inside an Azure DevOps organization.
+
+He also discussed Scrum concepts briefly, explaining how tickets and backlogs work, with stories and tasks being the two main work item types.
+
+Toward the end, he mentioned that today's session was focused on theory and setup, and that tomorrow the class will focus on hands-on project work, specifically building a YouTube clone project using Azure DevOps.
 He also shared a real project example where Azure Functions were used to automatically resize images uploaded to blob storage, demonstrating serverless computing in practice.
 
 The session concluded with Vikas motivating students to add cloud projects to their resumes and to continuously upgrade their skills for better career opportunities.
