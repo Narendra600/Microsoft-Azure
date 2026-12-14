@@ -1,0 +1,25 @@
+Here are key Q&A pairs from this Azure DevOps session:
+
+Q: Why do we need to learn Azure when we already know AWS and GCP?
+A: Companies demand multi-cloud expertise. Different applications may be more compatible with different clouds. If you are on the bench and an Azure opening comes, you cannot say no. Core concepts are very similar across clouds, only service names and 5-10% functionality differ.
+
+Q: What is the difference between Azure Portal and Azure DevOps?
+A: Azure Portal (portal.azure.com) is where you manage cloud services like VMs, databases, and storage. Azure DevOps (dev.azure.com) is a separate tool used for CI/CD pipelines, boards, repos, and project management.
+
+Q: What are the five main services inside Azure DevOps?
+A: Boards (like Jira for ticket/story management), Pipelines (CI/CD), Repos (like GitHub for source code), Test Plans (for unit testing), and Artifacts (like Nexus or JFrog for storing build artifacts).
+
+Q: How does CDN work?
+A: CDN (Content Delivery Network) uses edge locations called POP (Point of Presence) to serve content from locations closest to the user. AWS has around 700 POP locations. This reduces latency for global users without hosting full servers everywhere.
+
+Q: What is the Azure account hierarchy?
+A: The structure is Tenant (entire organization) at the top, then Management Groups (with policies and rules), then Subscriptions (separate billing units), and finally Resources inside subscriptions. This full setup is called a Landing Zone.
+
+Q: What is a Subscription in Azure?
+A: A Subscription represents a billing account. Different projects or teams can have separate subscriptions so their costs are tracked independently. For learning purposes, you should create only one subscription.
+
+Q: What is Blob Storage in Azure?
+A: Blob (Binary Large Object) storage is used for storing large unstructured files like images, videos, backups, and application logs. It is equivalent to S3 in AWS and Cloud Storage in GCP.
+
+Q: What is Azure Function?
+A: Azure Function is a serverless compute service similar to AWS Lambda. It runs code based on events without needing a dedicated VM. Example use case: automatically resizing images when uploaded to Blob Storage.
