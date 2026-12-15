@@ -34,3 +34,14 @@ Once configuration is done, the agent will connect to the server and start liste
 Go back to Agent Pools in your project settings and refresh to see the agent listed and active.
 
 This completes the project and self-hosted agent setup as discussed in the session.
+
+
+Based on the meeting context, here is a brief explanation of why both URLs are used:
+
+dev.azure.com (or aex.dev.azure.com) is the URL specifically for Azure DevOps services. This is where you manage your DevOps projects, pipelines, agent pools, repositories, and related configurations. During the session, this URL was used to set up agent pools, create Personal Access Tokens (PAT), and configure self-hosted agents.
+
+portal.azure.com is the general Azure cloud portal used to manage broader cloud resources like virtual machines, subscriptions, storage, and other Azure services.
+
+In simple terms, dev.azure.com is specifically for DevOps workflows and CI/CD pipeline management, while portal.azure.com is for overall Azure cloud infrastructure management. They serve different purposes, which is why both may come up during an Azure DevOps setup session.
+
+The meeting context does not go into deep detail explicitly comparing the two URLs, but the session was primarily focused on dev.azure.com for agent and pipeline setup activities.
