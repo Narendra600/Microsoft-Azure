@@ -1,0 +1,11 @@
+Here is a step-by-step summary of the pipeline practical done by Vikas in the last 20 minutes of the session:
+
+Agent Setup: Vikas guided participants to create an Agent Pool in Azure DevOps Project Settings. A new pool was created and an agent was configured. The agent zip file was downloaded, extracted, and placed inside a manually created folder (e.g., C:\agent). PowerShell was opened as Administrator and the config.cmd command was run to configure the agent. During configuration, it asked for the server URL (dev.azure.com/your-org-name), PAT token, agent pool name, and agent name. After successful setup, the agent showed as Online in Azure DevOps.
+
+PAT Token Creation: Vikas went to User Settings and clicked on Personal Access Tokens. A new token was created with Full Access and a name like "youtube" or any preferred name. The token was copied and saved in Notepad. Vikas reminded everyone to delete the token after the class since it was visible in the recording.
+
+Service Connection: In Project Settings, under Pipelines, Vikas went to Service Connections. A new service connection was created using Azure Resource Manager. It was validated using the Gmail account used to create the Azure account. The Resource Group (named "Uttam Resource Group") was selected. The service connection was named "Sahoo Service Connection" as an example.
+
+Pipeline Creation: Vikas went to Pipelines and clicked New Pipeline. He selected the repository and chose Node.js as the language template. The YAML code was then customized. Three key lines were changed: Line 3 - Pool name (changed to the self-hosted agent pool name), Line 5 - Agent name, Line 35 - Application name and service connection name.
+
+Save and Run: After editing the YAML, Vikas clicked Save and Run. The pipeline triggered automatically as code was committed to the main branch. Initially there were issues because the wrong pool name was used (Default instead of the custom pool name). Once corrected, the pipeline picked up the job and started executing. Vikas also noted that if Node.js is not installed on the local machine, the pipeline may fail.
