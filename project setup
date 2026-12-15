@@ -45,3 +45,27 @@ portal.azure.com is the general Azure cloud portal used to manage broader cloud 
 In simple terms, dev.azure.com is specifically for DevOps workflows and CI/CD pipeline management, while portal.azure.com is for overall Azure cloud infrastructure management. They serve different purposes, which is why both may come up during an Azure DevOps setup session.
 
 The meeting context does not go into deep detail explicitly comparing the two URLs, but the session was primarily focused on dev.azure.com for agent and pipeline setup activities.
+
+Based on the session discussion, here is how an account was created on Azure DevOps:
+
+Go to the Azure DevOps website by searching for it in your browser. You will see options including a free trial and pay-as-you-go option.
+
+Select the free trial option or use an existing subscription if you already have one.
+
+Click on Login and sign in with your credentials. The system may ask you to verify twice, including verification through Gmail.
+
+Once logged in, if you already have an existing account or subscription, you can select that option to proceed.
+
+After account creation, you need to create a Project inside Azure DevOps.
+
+Once the project is created, go to Project Settings and navigate to Agent Pools to set up your self-hosted agent.
+
+To set up the agent, you need to create a Personal Access Token (PAT) by going to Settings, then Personal Access Tokens, clicking New Token, giving it a name, setting the duration, and selecting Full Access permissions.
+
+Download the agent setup files, create a folder on your machine, extract the files into that folder, and run the config command using PowerShell as Administrator.
+
+During configuration, you will be asked for the server URL (your Azure DevOps organization URL), the agent pool name, and the PAT token you created.
+
+Once configured, the agent will appear online in your Azure DevOps Agent Pool, and your machine will be ready to run pipelines.
+
+This is the general process discussed during the session for getting started with Azure DevOps account setup and agent configuration.
