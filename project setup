@@ -1,0 +1,36 @@
+Based on the session, here is how a project was created on Azure DevOps:
+
+First, open Azure DevOps by searching for it in the web browser. You will see a welcome page with options including a free trial or login.
+
+Log in to your existing account or create a new one. If you already have an account, select the existing subscription option.
+
+Once logged in, create a new project in your Azure DevOps organization.
+
+After the project is created, go to Project Settings (found at the bottom of the left panel).
+
+Inside Project Settings, scroll down to find the Agent Pools option.
+
+To add a new agent pool, click on Add Pool, then select Self-hosted and give the pool a name (for example, "localhost").
+
+Grant full access permissions to all.
+
+Inside the pool, click on New Agent to set up an agent. Download the agent setup files provided on that page.
+
+Create a folder on your local machine (for example, inside the C drive) and place the extracted agent files inside that folder.
+
+Open PowerShell as Administrator, navigate to the agent folder, and run the config command (config.cmd).
+
+During configuration, you will be asked to provide:
+
+The Azure DevOps server URL (your organization URL)
+The agent pool name you created
+A Personal Access Token (PAT) for authentication
+To create a PAT, go to Settings, select Personal Access Tokens, click New Token, give it a name, set the expiry duration, and select Full Access. Copy and save the token in Notepad as it will not be shown again.
+
+Complete the remaining configuration prompts by pressing Enter for default values where applicable.
+
+Once configuration is done, the agent will connect to the server and start listening for jobs.
+
+Go back to Agent Pools in your project settings and refresh to see the agent listed and active.
+
+This completes the project and self-hosted agent setup as discussed in the session.
