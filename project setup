@@ -69,3 +69,22 @@ During configuration, you will be asked for the server URL (your Azure DevOps or
 Once configured, the agent will appear online in your Azure DevOps Agent Pool, and your machine will be ready to run pipelines.
 
 This is the general process discussed during the session for getting started with Azure DevOps account setup and agent configuration.
+
+
+
+
+Based on the meeting context, there is no specific discussion about how to check if a free subscription is available or has ended. However, from the conversation, there is a brief mention related to Azure DevOps subscription options.
+
+When Gopal Patil mentioned accessing Azure DevOps, he encountered options including a free trial and pay-as-you-go subscription. The instructor advised him to log in and proceed accordingly.
+
+To check your Azure DevOps free subscription status, here are general steps you can follow based on the context clues from the meeting:
+
+Go to the Azure DevOps website and log in with your account credentials.
+
+Once logged in, if you see options like "free trial," "existing subscription," or "pay-as-you-go," it means your free subscription may still be active or you need to choose a plan.
+
+You can also check your subscription status by going to your Azure account settings or the billing section of your Azure portal to see if the free tier is still active or has expired.
+
+If the free subscription has ended, the portal will typically prompt you to upgrade or select a paid plan.
+
+The meeting does not go into further detail about specifically checking subscription status, so for a more accurate check, it is recommended to visit the Azure portal billing section or the Azure DevOps organization settings to review your current subscription and usage details.
