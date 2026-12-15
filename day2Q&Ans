@@ -1,0 +1,19 @@
+Here are some Questions and Answers based on this Azure DevOps meeting:
+
+Q: What is the purpose of setting up a Self-Hosted Agent in Azure DevOps?
+A: A self-hosted agent allows you to use your own laptop or machine to provide CPU and memory resources to run Azure Pipelines, instead of using Microsoft-hosted agents.
+
+Q: What is a PAT in Azure DevOps?
+A: PAT stands for Personal Access Token. It is used for authentication when configuring an agent. You can create it by going to Settings, then selecting Personal Access Tokens, clicking New Token, giving it a name, setting an expiry duration, and granting Full Access.
+
+Q: What are the steps to set up a Self-Hosted Agent?
+A: First, go to Project Settings and find Agent Pools. Create a new pool and add a new agent. Download the agent package. Create a folder (e.g., on C drive). Extract the downloaded files into that folder. Open PowerShell as Administrator inside that folder. Run the config.cmd file. Provide the Azure DevOps organization URL, authentication type (PAT), your PAT token, agent pool name, and agent name when prompted.
+
+Q: Where can you find the Azure DevOps organization URL?
+A: The URL is visible in your browser when you are logged into Azure DevOps. It follows the format: https://dev.azure.com/your-organization-name. You should copy the URL up to and including your organization name.
+
+Q: What should you do with your PAT token after the class?
+A: You should delete the PAT token after the class because it was visible in the session recording and could be a security risk if left active.
+
+Q: What happens after you successfully configure the agent?
+A: After configuration, the agent connects to your Azure DevOps project and becomes available in the agent pool. It can then be used by pipelines to execute build and deployment tasks on your local machine.
