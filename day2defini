@@ -15,3 +15,24 @@ Agent Configuration Steps: During configuration, participants would be prompted 
 Troubleshooting: Several participants faced issues such as not finding the downloaded files (some had saved them to the Desktop), needing to run PowerShell as Administrator, and slow machine speeds causing delays in extraction.
 
 Overall, the session was a hands-on practical exercise helping participants set up a self-hosted Azure DevOps pipeline agent on their local machines.
+
+
+Here is a summary of the session:
+
+The session focused on setting up a self-hosted Azure DevOps agent on a local machine. The instructor (Vikas) guided participants through the following steps:
+
+Creating a Project: Participants were asked to create a new project in Azure DevOps and navigate to Project Settings.
+
+Setting Up Agent Pool: Under Project Settings, participants went to Agent Pools and created a new self-hosted pool. A new agent was added to this pool, with full access permissions granted.
+
+Downloading the Agent: Participants were instructed to click on "New Agent" and download the agent setup files. Some participants faced difficulty locating the downloaded files (some had saved them to the Desktop or Downloads folder).
+
+Creating a Folder and Extracting Files: Participants were guided to create a folder (e.g., on the C drive) and place the extracted agent files inside it. Several participants faced confusion about where to extract and paste the files.
+
+Running Configuration via PowerShell: Participants were told to open PowerShell as Administrator, navigate to the agent folder, and run the configuration command (config.cmd). Some participants encountered issues running commands due to not using Administrator mode.
+
+Creating a Personal Access Token (PAT): To authenticate the agent, participants were guided to go to Azure DevOps Settings, find Personal Access Tokens, create a new token (named something like "youtube" or "project4"), set the expiry, grant Full Access, and copy the token to Notepad.
+
+Completing Agent Configuration: Once the PAT was created, participants were told to run the config file, provide the Azure DevOps server URL, select the agent pool name they created, provide the agent name (e.g., localhost), and paste the PAT token when prompted.
+
+Throughout the session, the instructor patiently helped participants who faced issues with file extraction, folder creation, PowerShell permissions, and locating downloaded files. The goal was to successfully connect a local machine as a self-hosted agent to Azure DevOps pipelines.
