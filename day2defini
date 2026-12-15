@@ -1,0 +1,17 @@
+Here is a summary of the session:
+
+This was Day 2 of an Azure DevOps training session (Project-5, Batch-45), conducted primarily by Vikas from CloudDevOpsHub. The session focused on setting up a Self-Hosted Agent in Azure DevOps. The key activities covered were:
+
+Project Setup: Participants were guided to create or use an existing Azure DevOps project and navigate to Project Settings.
+
+Agent Pool Creation: The instructor walked participants through creating a new Agent Pool, naming it, and setting up an agent within it. Participants clicked on "New Agent" to begin the setup process.
+
+Agent Download and Configuration: Participants were instructed to download the agent files, create a folder (manually or via command), place the extracted agent files into that folder, and then run the configuration command (config.cmd) using PowerShell with Administrator privileges.
+
+Personal Access Token (PAT): The instructor explained that PAT stands for Personal Access Token. Participants were guided to go to Settings, find the Personal Access Token option, create a new token (named something like "youtube" or a project-specific name), set its duration, grant Full Access, and copy the token to Notepad for later use.
+
+Agent Configuration Steps: During configuration, participants would be prompted to provide the server URL (dev.azure.com), select the agent pool name, provide the agent name (e.g., localhost), and enter the PAT token for authentication.
+
+Troubleshooting: Several participants faced issues such as not finding the downloaded files (some had saved them to the Desktop), needing to run PowerShell as Administrator, and slow machine speeds causing delays in extraction.
+
+Overall, the session was a hands-on practical exercise helping participants set up a self-hosted Azure DevOps pipeline agent on their local machines.
